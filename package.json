@@ -1,0 +1,16 @@
+{
+  "name": "mein-alkathab",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "qrcode-generator": "^2.0.4"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
